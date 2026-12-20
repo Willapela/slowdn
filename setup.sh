@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
 # SlowDNS installer — baixa o binário + instalador, configura e sobe o serviço.
-# Uso:  bash <(curl -fsSL https://raw.githubusercontent.com/Willapela/slowdns-installer/main/setup.sh)
+# Uso:  bash <(curl -fsSL https://raw.githubusercontent.com/Willapela/slowdn/main/setup.sh)
 set -euo pipefail
 
-REPO_RAW="${SLOWDNS_REPO_RAW:-https://raw.githubusercontent.com/Willapela/slowdns-installer/main}"
+REPO_RAW="${SLOWDNS_REPO_RAW:-https://raw.githubusercontent.com/Willapela/slowdn/main}"
 DIR=/root/slowdns
 SELF_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]:-$0}")" 2>/dev/null && pwd -P || echo "")"
 

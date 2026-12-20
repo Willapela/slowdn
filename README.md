@@ -1,11 +1,11 @@
-# slowdns-installer
+# slowdn
 
 Instalador do servidor SlowDNS (DNSTT) para VPS Linux amd64 com systemd.
 
 ## Instalar (um comando, como root)
 
 ```sh
-bash <(curl -fsSL https://raw.githubusercontent.com/Willapela/slowdn-installer/main/setup.sh)
+bash <(curl -fsSL https://raw.githubusercontent.com/Willapela/slowdn/main/setup.sh)
 ```
 
 O script pergunta o **domínio NS** e o **destino SSH**, gera as chaves, cria o serviço `slowdns`
